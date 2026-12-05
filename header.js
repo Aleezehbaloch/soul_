@@ -1,4 +1,3 @@
-
 document.currentScript.insertAdjacentHTML("beforebegin", `
   <div class="announcement-bar">
     A little treat for you — free delivery on orders over Rs. 5,000 <span>♡</span>
@@ -164,6 +163,9 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
   </header>
 `);
 
+/* ============================================================
+   Mega Menu setup
+   ============================================================ */
 function setupMegaMenu(itemSelector, toggleSelector) {
   const navItem = document.querySelector(itemSelector);
   const navToggle = navItem?.querySelector(toggleSelector);
@@ -175,7 +177,8 @@ function setupMegaMenu(itemSelector, toggleSelector) {
     navToggle.setAttribute("aria-expanded", "false");
   };
 
-  navToggle.addEventListener("click", () => {
+  navToggle.addEventListener("click", (e) => {
+    e.stopPropagation();
     const isOpen = navItem.classList.toggle("is-open");
     navToggle.setAttribute("aria-expanded", String(isOpen));
   });
@@ -197,6 +200,71 @@ setupMegaMenu(".new-in-nav-item", ".new-in-nav-toggle");
 setupMegaMenu(".women-nav-item", ".women-nav-toggle");
 setupMegaMenu(".shop-all-nav-item", ".shop-all-nav-toggle");
 
+/* ============================================================
+   ✅ Search toggle — YEH MISSING THA
+   ============================================================ */
+const searchForm   = document.querySelector(".header-search");
+const searchToggle = document.querySelector(".search-toggle");
+const searchInput  = searchForm?.querySelector('input[type="search"]');
+
+if (searchForm && searchToggle && searchInput) {
+  const SEARCH_ICON = '<i class="bi bi-search"></i>';
+  const CLOSE_ICON  = '<i class="bi bi-x-lg"></i>';
+
+  const openSearch = () => {
+    searchForm.classList.add("is-open");
+    searchToggle.setAttribute("aria-expanded", "true");
+    searchToggle.innerHTML = CLOSE_ICON;
+    // focus ke liye chhota delay — CSS width transition ke baad cursor theek dikhe
+    requestAnimationFrame(() => searchInput.focus());
+  };
+
+  const closeSearch = () => {
+    searchForm.classList.remove("is-open");
+    searchToggle.setAttribute("aria-expanded", "false");
+    searchToggle.innerHTML = SEARCH_ICON;
+  };
+
+  searchToggle.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (searchForm.classList.contains("is-open")) {
+      closeSearch();
+    } else {
+      openSearch();
+    }
+  });
+
+  // Bahar click par band
+  document.addEventListener("click", (e) => {
+    if (!searchForm.contains(e.target)) {
+      if (searchForm.classList.contains("is-open")) closeSearch();
+    }
+  });
+
+  // Escape se band
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && searchForm.classList.contains("is-open")) {
+      closeSearch();
+      searchToggle.focus();
+    }
+  });
+
+  // Form submit — shop page par search param ke saath
+  searchForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = searchInput.value.trim();
+    if (q) {
+      window.location.href = "shop.html?search=" + encodeURIComponent(q);
+    } else {
+      searchInput.focus();
+    }
+  });
+}
+
+/* ============================================================
+   Navbar items reorder
+   ============================================================ */
 const navbarItems = document.querySelector(".navbar-nav");
 
 if (navbarItems) {
