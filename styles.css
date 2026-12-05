@@ -698,7 +698,7 @@ body { color: var(--ink); background: #f8f5ef; }
 .home-page .navbar .nav-link { color: #fff; }
 .home-page .navbar .nav-link::after { background: #9b765b; }
 .home-page .navbar .nav-link:hover, .home-page .navbar .nav-link:focus-visible { color: #9b765b; }
-.home-page .cart-link, .home-page .cart-link:hover, .home-page .search-toggle { color: #fff; }
+.home-page .cart-link, .home-page .cart-link:hover, .home-page .search-toggle { color: #000; }
 .home-page .cart-count { color: #fff; background: #25211f; }
 .home-page .navbar-toggler { border-color: #ded8d2; }
 .home-page .navbar-toggler-icon { filter: invert(1); }
