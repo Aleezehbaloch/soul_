@@ -1,17 +1,31 @@
+
 document.currentScript.insertAdjacentHTML("beforebegin", `
-  <div class="announcement-bar">A little treat for you — free delivery on orders over Rs. 5,000 <span>♡</span></div>
+  <div class="announcement-bar">
+    A little treat for you — free delivery on orders over Rs. 5,000 <span>♡</span>
+  </div>
+
   <header class="site-header">
     <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
       <a class="navbar-brand soul-logo" href="index.html">soul<span>.</span></a>
-<<<<<<< HEAD
-=======
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#soulNav" aria-controls="soulNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
->>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#soulNav"
+        aria-controls="soulNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
       <div class="collapse navbar-collapse" id="soulNav">
         <ul class="navbar-nav mx-auto">
-          <li class="nav-item home-nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item home-nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
           <li class="nav-item new-in-nav-item">
-            <button class="nav-link new-in-nav-toggle" type="button" aria-expanded="false" aria-controls="newInMegaMenu">
+            <button class="nav-link new-in-nav-toggle" type="button"
+              aria-expanded="false" aria-controls="newInMegaMenu">
               New in <i class="bi bi-chevron-down" aria-hidden="true"></i>
             </button>
             <div class="new-in-mega-menu" id="newInMegaMenu" aria-label="New arrivals">
@@ -20,7 +34,7 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
                 <a href="shop.html">New Arrivals</a>
                 <a href="shop.html">Everyday in Colour</a>
                 <a href="shop.html">Soft Statements</a>
-                <a class="shop-all-view-all" href="shop.html">Explore New In <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="shop-all-view-all" href="shop.html">Explore New In <i class="bi bi-arrow-right"></i></a>
               </div>
               <a class="shop-all-hero new-in-hero" id="new-in-hero" href="shop.html" aria-label="Explore New In">
                 <img src="assets/new-in-blue-print-front.png" alt="New arrival outfit" loading="lazy">
@@ -31,8 +45,10 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
               </div>
             </div>
           </li>
+
           <li class="nav-item women-nav-item">
-            <button class="nav-link women-nav-toggle" type="button" aria-expanded="false" aria-controls="womenMegaMenu">
+            <button class="nav-link women-nav-toggle" type="button"
+              aria-expanded="false" aria-controls="womenMegaMenu">
               Women <i class="bi bi-chevron-down" aria-hidden="true"></i>
             </button>
             <div class="women-mega-menu" id="womenMegaMenu" aria-label="Women's latest styles">
@@ -41,7 +57,7 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
                 <a href="shop.html">Embroidered Sets</a>
                 <a href="shop.html">Co-ord Sets</a>
                 <a href="shop.html">Statement Suits</a>
-                <a class="shop-all-view-all" href="shop.html">Explore Women <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="shop-all-view-all" href="shop.html">Explore Women <i class="bi bi-arrow-right"></i></a>
               </div>
               <a class="shop-all-hero women-hero" id="women-hero" href="shop.html" aria-label="Explore Women's Styles">
                 <img src="assets/women-emerald-rose-front.png" alt="Women's embroidered outfit" loading="lazy">
@@ -52,8 +68,10 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
               </div>
             </div>
           </li>
+
           <li class="nav-item bridal-nav-item">
-            <button class="nav-link bridal-nav-toggle" type="button" aria-expanded="false" aria-controls="bridalMegaMenu">
+            <button class="nav-link bridal-nav-toggle" type="button"
+              aria-expanded="false" aria-controls="bridalMegaMenu">
               Bridals <i class="bi bi-chevron-down" aria-hidden="true"></i>
             </button>
             <div class="bridal-mega-menu" id="bridalMegaMenu" aria-label="Bridal collections">
@@ -66,7 +84,7 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
                 <a href="bridals.html">The Quintessential Red</a>
                 <a href="bridals.html">Bridal Consultation</a>
                 <a href="bridals.html">In Season</a>
-                <a class="bridal-mega-all" href="bridals.html">View all bridals <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="bridal-mega-all" href="bridals.html">View all bridals <i class="bi bi-arrow-right"></i></a>
               </div>
               <a class="bridal-mega-hero" href="bridals.html" aria-label="Explore the bridal collection">
                 <img src="assets/bridal-look-1.png" alt="Bride in an ivory embroidered bridal ensemble" loading="lazy">
@@ -88,10 +106,13 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
               </div>
             </div>
           </li>
+
           <li class="nav-item shop-all-nav-item">
             <div class="shop-all-nav-controls">
               <a class="nav-link shop-all-nav-link" href="shop.html">Shop all</a>
-              <button class="shop-all-nav-toggle" type="button" aria-label="Open Shop All menu" aria-expanded="false" aria-controls="shopAllMegaMenu">
+              <button class="shop-all-nav-toggle" type="button"
+                aria-label="Open Shop All menu" aria-expanded="false"
+                aria-controls="shopAllMegaMenu">
                 <i class="bi bi-chevron-down" aria-hidden="true"></i>
               </button>
             </div>
@@ -101,7 +122,7 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
                 <a href="shop.html#shop-all-products">The Curated Edit</a>
                 <a href="shop.html#shop-all-kids-products">Little Looks, Made with Love</a>
                 <a href="shop.html#shop-all-products">New Arrivals</a>
-                <a class="shop-all-view-all" href="shop.html">Explore all collections <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="shop-all-view-all" href="shop.html">Explore all collections <i class="bi bi-arrow-right"></i></a>
               </div>
               <a class="shop-all-hero" href="shop.html#shop-all-products" aria-label="Explore The Curated Edit">
                 <img src="assets/arrival-neel-front.png" alt="Model wearing a colourful new arrival" loading="lazy">
@@ -124,25 +145,20 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
             </div>
           </li>
         </ul>
-<<<<<<< HEAD
       </div>
-      <div class="navbar-tools">
-=======
->>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
-        <div class="header-actions">
-          <form class="header-search" action="index.html#shop" role="search">
-            <label class="visually-hidden" for="headerSearch">Search products</label>
-            <input id="headerSearch" type="search" name="search" placeholder="Search products">
-            <button class="search-toggle" type="button" aria-label="Open product search" aria-expanded="false"><i class="bi bi-search"></i></button>
-          </form>
-<<<<<<< HEAD
-          <a class="cart-link" href="cart.html" aria-label="Shopping bag"><i class="bi bi-cart3"></i><b class="cart-count" data-cart-count>0</b></a>
-        </div>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#soulNav" aria-controls="soulNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-=======
-          <a class="cart-link" href="cart.html" aria-label="Shopping bag"><i class="bi bi-bag"></i><span>Bag</span><b class="cart-count" data-cart-count>0</b></a>
-        </div>
->>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
+
+      <div class="header-actions">
+        <form class="header-search" action="index.html#shop" role="search">
+          <label class="visually-hidden" for="headerSearch">Search products</label>
+          <input id="headerSearch" type="search" name="search" placeholder="Search products">
+          <button class="search-toggle" type="button" aria-label="Open product search" aria-expanded="false">
+            <i class="bi bi-search"></i>
+          </button>
+        </form>
+        <a class="cart-link" href="cart.html" aria-label="Shopping bag">
+          <i class="bi bi-bag"></i><span>Bag</span>
+          <b class="cart-count" data-cart-count>0</b>
+        </a>
       </div>
     </nav>
   </header>
@@ -182,20 +198,16 @@ setupMegaMenu(".women-nav-item", ".women-nav-toggle");
 setupMegaMenu(".shop-all-nav-item", ".shop-all-nav-toggle");
 
 const navbarItems = document.querySelector(".navbar-nav");
-[
-  ".home-nav-item",
-  ".shop-all-nav-item",
-  ".new-in-nav-item",
-  ".bridal-nav-item",
-  ".women-nav-item",
-].forEach((selector) => navbarItems.appendChild(navbarItems.querySelector(selector)));
-<<<<<<< HEAD
 
-const siteHeader = document.querySelector(".site-header");
-if (siteHeader) {
-  document.addEventListener("pointerdown", (event) => {
-    siteHeader.classList.toggle("is-highlighted", siteHeader.contains(event.target));
+if (navbarItems) {
+  [
+    ".home-nav-item",
+    ".shop-all-nav-item",
+    ".new-in-nav-item",
+    ".bridal-nav-item",
+    ".women-nav-item",
+  ].forEach((selector) => {
+    const item = navbarItems.querySelector(selector);
+    if (item) navbarItems.appendChild(item);
   });
 }
-=======
->>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
