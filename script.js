@@ -428,6 +428,7 @@ function formatPrice(price) {
   return currency.format(price).replace("PKR", "Rs.");
 }
 
+<<<<<<< HEAD
 function productGalleryMarkup(product, images) {
   const galleryImages = images.filter((image, index) => {
     return image.src && images.findIndex((candidate) => candidate.src === image.src) === index;
@@ -468,6 +469,8 @@ function setupProductGallery(container) {
   });
 }
 
+=======
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
 function productCard(product) {
   const productUrl = `product.html?id=${encodeURIComponent(product.id)}`;
   return collectionCardMarkup(product, {
@@ -658,12 +661,20 @@ function renderProductDetail() {
   const price = product.price === null ? "Price on request" : formatPrice(product.price);
   const colorNote = product.color ? `<div class="color-note"><span class="color-swatch"></span> Colour: <b>${product.color}</b></div>` : "";
   const deliveryPerk = product.price === null ? "Price & delivery confirmed on WhatsApp" : "Free delivery over Rs. 5,000";
+<<<<<<< HEAD
   const productImages = [
     { src: product.image, label: `${product.name} front view` },
     { src: product.backImage || product.detailImage, label: `${product.name} detail view` }
   ];
   container.innerHTML = `
     ${productGalleryMarkup(product, productImages)}
+=======
+  container.innerHTML = `
+    <div class="product-detail-image" data-aos="fade-right">
+      <img src="${product.image}" alt="${product.name}">
+      <span class="product-badge">${product.badge || "Made for your moments"}</span>
+    </div>
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
     <div class="product-detail-copy" data-aos="fade-left">
       <span class="eyebrow">${product.category}</span>
       <h1>${product.name}</h1>
@@ -684,7 +695,10 @@ function renderProductDetail() {
       <details class="product-description-detail" id="size-guide"><summary>Size guide & care <i class="bi bi-plus"></i></summary><p>Our pieces are designed for a relaxed, comfortable fit. If you prefer a closer fit, consider sizing down. ${product.description} Please follow the care instructions on the garment label.</p></details>
     </div>`;
 
+<<<<<<< HEAD
   setupProductGallery(container);
+=======
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
   let quantity = 1;
   container.querySelectorAll("[data-quantity]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -721,10 +735,19 @@ function renderBridalProductDetail(container, product) {
   document.querySelector(".related-products")?.setAttribute("hidden", "");
   const images = [
     { src: product.image, label: `${product.name} front view` },
+<<<<<<< HEAD
     { src: product.backImage, label: `${product.name} detail view` }
   ];
   container.innerHTML = `
     ${productGalleryMarkup(product, images)}
+=======
+    ...(product.backImage ? [{ src: product.backImage, label: `${product.name} back view` }] : [])
+  ];
+  container.innerHTML = `
+    <div class="bridal-detail-gallery" aria-label="${product.name} product photos">
+      ${images.map((image) => `<figure><img src="${image.src}" alt="${image.label}"></figure>`).join("")}
+    </div>
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
     <div class="product-detail-copy bridal-detail-copy">
       <span class="eyebrow">${product.category}</span>
       <h1>${product.name}</h1>
@@ -740,7 +763,10 @@ function renderBridalProductDetail(container, product) {
       <div class="product-perks"><span><i class="bi bi-box-seam"></i> Made for your special moments</span><span><i class="bi bi-truck"></i> Delivery details confirmed on WhatsApp</span></div>
     </div>`;
 
+<<<<<<< HEAD
   setupProductGallery(container);
+=======
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
   const orderLink = container.querySelector(".bridal-order-link");
   const sizeMessage = container.querySelector(".bridal-size-message");
   orderLink.addEventListener("click", (event) => {
@@ -1225,6 +1251,10 @@ function setupScrollAnimations() {
 
   const hero = document.querySelector(".hero-section");
   const heroImage = document.querySelector(".hero-image");
+<<<<<<< HEAD
+=======
+  const heroCopy = document.querySelector(".hero-copy");
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
   if (hero && heroImage) {
     gsap.to(heroImage, {
       yPercent: 12,
@@ -1232,6 +1262,7 @@ function setupScrollAnimations() {
       scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true }
     });
   }
+<<<<<<< HEAD
 
   gsap.utils.toArray(".occasion-heading, .story-copy, .story-image").forEach((element) => {
     gsap.from(element, {
@@ -1256,6 +1287,11 @@ function setupScrollAnimations() {
       scrollTrigger: { trigger: container, start: "top 88%", once: true }
     });
   });
+=======
+  if (heroCopy) {
+    gsap.from(heroCopy, { y: 30, autoAlpha: 0, duration: 0.9, delay: 0.15, ease: "power3.out" });
+  }
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
 
   const bridalTitle = document.querySelector(".bridal-title");
   if (bridalTitle) {

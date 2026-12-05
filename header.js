@@ -3,6 +3,10 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
   <header class="site-header">
     <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
       <a class="navbar-brand soul-logo" href="index.html">soul<span>.</span></a>
+<<<<<<< HEAD
+=======
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#soulNav" aria-controls="soulNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
       <div class="collapse navbar-collapse" id="soulNav">
         <ul class="navbar-nav mx-auto">
           <li class="nav-item home-nav-item"><a class="nav-link" href="index.html">Home</a></li>
@@ -120,17 +124,25 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
             </div>
           </li>
         </ul>
+<<<<<<< HEAD
       </div>
       <div class="navbar-tools">
+=======
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
         <div class="header-actions">
           <form class="header-search" action="index.html#shop" role="search">
             <label class="visually-hidden" for="headerSearch">Search products</label>
             <input id="headerSearch" type="search" name="search" placeholder="Search products">
             <button class="search-toggle" type="button" aria-label="Open product search" aria-expanded="false"><i class="bi bi-search"></i></button>
           </form>
+<<<<<<< HEAD
           <a class="cart-link" href="cart.html" aria-label="Shopping bag"><i class="bi bi-cart3"></i><b class="cart-count" data-cart-count>0</b></a>
         </div>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#soulNav" aria-controls="soulNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+=======
+          <a class="cart-link" href="cart.html" aria-label="Shopping bag"><i class="bi bi-bag"></i><span>Bag</span><b class="cart-count" data-cart-count>0</b></a>
+        </div>
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
       </div>
     </nav>
   </header>
@@ -177,6 +189,7 @@ const navbarItems = document.querySelector(".navbar-nav");
   ".bridal-nav-item",
   ".women-nav-item",
 ].forEach((selector) => navbarItems.appendChild(navbarItems.querySelector(selector)));
+<<<<<<< HEAD
 
 const siteHeader = document.querySelector(".site-header");
 if (siteHeader) {
@@ -184,3 +197,5 @@ if (siteHeader) {
     siteHeader.classList.toggle("is-highlighted", siteHeader.contains(event.target));
   });
 }
+=======
+>>>>>>> 89447d3df7d62d23304f9a3b571709b37b65e0fa
